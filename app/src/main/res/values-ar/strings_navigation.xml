@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="navigation_practice">تدريب</string>
+    <string name="navigation_progress">التقدم</string>
+    <string name="navigation_settings">الإعدادات</string>
+    <string name="navigation_open_menu">فتح قائمة التنقل</string>
+    <string name="navigation_open_menu_unread">فتح قائمة التنقل، رسالة جديدة</string>
+    <string name="navigation_close_menu">إغلاق قائمة التنقل</string>
+    <string name="navigation_tagline">تعلم اللغات مع يوتيوب</string>
+    <string name="navigation_app_language">لغة التطبيق</string>
+    <string name="navigation_device_language">لغة الجهاز</string>
+    <string name="navigation_no_browser">لا يوجد متصفح متاح لفتح GitHub.</string>
+    <string name="navigation_licenses">تراخيص مفتوحة المصدر</string>
+    <string name="navigation_source_code">عرض الكود المصدري</string>
+    <string name="navigation_sponsor">ادعمنا على GitHub</string>
+    <string name="navigation_github_repository">شاهد مستودع GitHub</string>
+    <string name="navigation_our_discord">انضم إلى ديسكورد الخاص بنا</string>
+    <string name="navigation_privacy_policy">سياسة الخصوصية</string>
+    <string name="navigation_loading">جارٍ تحميل التراخيص...</string>
+    <string name="navigation_summary">Linami © 2026 هوانغ ترونغ كين. التطبيق برنامج مجاني تحت رخصة MIT.</string>
+    <string name="settings_about_summary">سياسة الخصوصية وتراخيص مفتوحة المصدر</string>
+    <string name="sponsor_dialog_title">ادعم Linami</string>
+    <string name="sponsor_dialog_message">شكراً لاستخدامك Linami! صنعه شخص واحد، والميزات الأساسية مجانية للأبد.</string>
+    <string name="sponsor_dialog_later">ربما لاحقاً</string>
+    <string name="sponsor_dialog_return_thank_you">شكراً لك، هذا يعني الكثير ❤️</string>
+    <string name="sponsor_dialog_amount">$%1$s</string>
+    <string name="sponsor_tier_open_tier">ادعم بمبلغ %1$s شهرياً</string>
+    <string name="sponsor_dialog_one_time">أو ادعم مرة واحدة</string>
+    <string name="sponsor_tier_supporter_perk">شكر صغير ودائم. تحصل على شارة داعم على GitHub.</string>
+    <string name="sponsor_tier_learner_perk">يساعد في دفع تكاليف الذكاء الاصطناعي والخوادم والمتجر. تتضمن شارة داعم.</string>
+    <string name="sponsor_tier_champion_perk">يساعد في تمويل الميزات الجديدة ونسخة الآيفون، بالإضافة إلى اسمك في ملف README.</string>
+    <string name="sponsor_tier_supporter" translatable="false">Supporter</string>
+    <string name="sponsor_tier_learner" translatable="false">Learner</string>
+    <string name="sponsor_tier_champion" translatable="false">Champion</string>
+    <string name="sponsor_tier_perk_line" translatable="false">%1$s: %2$s</string>
+</resources>
