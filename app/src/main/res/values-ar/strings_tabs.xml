@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_tabs_title">تبويبات YouTube</string>
+    <string name="tabs_menu_title">التبويبات (%1$d)</string>
+    <string name="tabs_list_shown">تم عرض قائمة التبويبات</string>
+    <string name="tabs_list_hidden">تم إخفاء قائمة التبويبات</string>
+    <string name="tabs_new_tab">تبويب جديد</string>
+    <string name="tabs_new_tab_other_account">تبويب جديد بحساب آخر</string>
+    <string name="tabs_account_main">الحساب 1 (الرئيسي)</string>
+    <string name="tabs_account">الحساب %1$d</string>
+    <string name="tabs_full">يمكن فتح حتى %1$d تبويب. أغلق واحداً لتفتح آخر.</string>
+    <string name="tabs_close">إغلاق التبويب %1$s</string>
+    <string name="tabs_move_up">نقل التبويب للأعلى</string>
+    <string name="tabs_move_down">نقل التبويب للأسفل</string>
+    <string name="tabs_name_video">فيديو YouTube</string>
+    <string name="tabs_name_home">الصفحة الرئيسية لـ YouTube</string>
+    <string name="tabs_name_page">صفحة YouTube</string>
+    <string name="tabs_name_web_browser">متصفح الويب</string>
+    <string name="tabs_empty_title">لا توجد تبويبات YouTube مفتوحة.</string>
+    <string name="tabs_empty_message">لا توجد تبويبات YouTube مفتوحة. افتح تبويب YouTube جديداً لتواصل المشاهدة بالترجمة المزدوجة.</string>
+    <string name="tabs_open_new_youtube_tab">فتح تبويب YouTube جديد</string>
+    <string name="tabs_open_in_new_tab">فتح في تبويب جديد</string>
+    <string name="tabs_open_here">فتح هنا</string>
+    <string name="tabs_opened_in_new_tab">تم الفتح في تبويب جديد</string>
+    <string name="tabs_show">عرض</string>
+    <string name="tabs_show_note">افتح التبويبات وبدّل بينها من التبويبات في القائمة. التبويب المفتوح فقط هو الذي يُشغَّل، والفيديو يُفتح مرة أخرى من حيث تركته. اضغط مطولاً على فيديو في YouTube لفتحه في تبويب جديد. اضغط مطولاً واسحب تبويباً في القائمة لإعادة ترتيبه.</string>
+    <string name="tabs_different_accounts_title">استخدام حسابات Google مختلفة</string>
+    <string name="tabs_different_accounts_description">يضيف \"تبويب جديد بحساب آخر\" أسفل التبويبات. الحسابان 2 و 3 يحتفظ كل منهما بتسجيل دخول Google الخاص به؛ الحساب 1 هو حسابك المعتاد. عند الإيقاف: كل تبويب يستخدم الحساب 1.</string>
+    <string name="tabs_different_accounts_unsupported">تحتاج حسابات Google المختلفة إلى Android System WebView أحدث. حدّثه من Google Play لاستخدامها.</string>
+</resources>
