@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dictionaries_button">القواميس</string>
+    <string name="dictionaries_title">البحث عن \"%1$s\"</string>
+    <string name="dictionaries_add">إضافة قاموس</string>
+    <string name="dictionaries_add_title">قاموسك \"%1$s\"</string>
+    <string name="dictionaries_name">الاسم</string>
+    <string name="dictionaries_address">العنوان</string>
+    <string name="dictionaries_problem_name">أعطِ له اسماً</string>
+    <string name="dictionaries_problem_address">استخدم عنوان ويب يبدأ بـ https://</string>
+    <string name="dictionaries_problem_word">ضع الكلمة (word) حيث تذهب الكلمة في العنوان</string>
+    <string name="dictionaries_problem_room">لا توجد مساحة لمزيد من القواميس. أزل واحداً أولاً.</string>
+    <string name="dictionaries_word">الكلمة التي بحثت عنها</string>
+    <string name="dictionaries_save">حفظ</string>
+    <string name="dictionaries_remove">إزالة \"%1$s\"</string>
+    <string name="dictionaries_more">المزيد</string>
+    <string name="dictionaries_restore">استعادة المدمج</string>
+    <string name="dictionaries_cannot_open">لا يستطيع أي تطبيق فتح هذه الصفحة</string>
+    <string name="dictionaries_address_example" translatable="false">https://www.pealim.com/search/?q=word</string>
+</resources>
