@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_ads_title">الإعلانات &amp; الرعاة</string>
+    <string name="ads_skip_ads_title">تخطي الإعلانات</string>
+    <string name="ads_skip_ads_description">يكتم إعلانات فيديو YouTube، ويشغّلها بسرعة، ويضغط تخطي فور ظهوره.</string>
+    <string name="ads_skip_sponsors_description">يتجاوز أجزاء الرعاة عندما يصل إليها الفيديو أثناء التشغيل، من SponsorBlock.</string>
+    <string name="ads_always_skip_sponsors_title">تخطي الرعاة دائماً</string>
+    <string name="ads_always_skip_sponsors_description">يتخطى أيضاً جزء الراعي عندما تقفز إليه. اضغط على أحد أجزائه لتشغيله، لأن YouTube يقرر متى تُشغَّل. إذا حذّر YouTube من حاجبات الإعلانات، فقد تُغلق الإعلانات على الفيديو.</string>
+    <string name="ads_skip_ads_note">لأن YouTube يقرر متى تُشغَّل.</string>
+    <string name="ads_skipped_sponsor_note">تم تخطي الراعي</string>
+    <string name="ads_last_ad_check">آخر فحص للإعلانات: %1$s</string>
+    <string name="ads_sponsor_parts_check">أجزاء الرعاة في آخر فيديو: %1$d</string>
+</resources>
