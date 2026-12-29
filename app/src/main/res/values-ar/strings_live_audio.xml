@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="live_audio_listen">بدء الترجمة الحية بالذكاء الاصطناعي</string>
+    <string name="live_audio_note">يستخدم مفتاح Gemini الخاص بك. يذهب صوت الفيديو إلى Google، ومع المفتاح المجاني قد تستخدم Google الصوت لتحسين منتجاتها.</string>
+    <string name="live_audio_needs_key">الترجمة الحية بالذكاء الاصطناعي تستخدم مفتاح Gemini من الإعدادات ← مساعد الذكاء الاصطناعي. أضف واحداً، ثم عد إلى هذا الفيديو.</string>
+    <string name="live_audio_title">الترجمة الحية بالذكاء الاصطناعي</string>
+    <string name="live_audio_listening">يستمع Gemini إلى الفيديو.</string>
+    <string name="live_audio_no_sound">لم يأتِ أي صوت من الفيديو، لذلك توقفت الترجمة بالذكاء الاصطناعي. حاول مرة أخرى عندما يُشغَّل مع الصوت.</string>
+    <string name="live_audio_problem_refused">لم يكتب Gemini ترجمة لهذا الفيديو.</string>
+    <string name="live_audio_realtime_unavailable">مفتاح Gemini الخاص بك لا يستطيع استخدام النسخ الحي الآن.</string>
+    <string name="live_audio_choice">الذكاء الاصطناعي الحي في الوقت الحقيقي (Gemini)</string>
+    <string name="live_audio_back">العودة إلى الترجمة</string>
+    <string name="live_audio_paused">متوقف مؤقتاً</string>
+    <string name="live_audio_earlier">الجمل السابقة</string>
+    <string name="live_audio_retrying">جارٍ إعادة الاتصال بـ Gemini…</string>
+</resources>
