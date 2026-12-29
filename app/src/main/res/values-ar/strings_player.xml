@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="player_subtitle_settings">إعدادات الترجمة</string>
+    <string name="player_dual_subtitle_settings">إعدادات الترجمة المزدوجة</string>
+    <string name="player_show_dual_subtitles">إظهار الترجمة المزدوجة</string>
+    <string name="player_hide_dual_subtitles">إخفاء الترجمة المزدوجة</string>
+    <string name="player_loading_captions">جارٍ تحميل الترجمة...</string>
+    <string name="player_finding_captions">جارٍ البحث عن الترجمة</string>
+    <string name="player_source_to_target">%1$s ← %2$s</string>
+    <string name="player_video_split_state">الفيديو %1$d بالمئة</string>
+    <string name="player_retry_translation">إعادة محاولة الترجمة</string>
+    <string name="player_retry_captions">إعادة محاولة الترجمة</string>
+    <string name="player_retry_full_transcript">إعادة محاولة النص الكامل</string>
+    <string name="player_search_languages">بحث في اللغات</string>
+    <string name="player_language_selected">محدد</string>
+    <string name="player_recent_languages">الأخيرة</string>
+    <string name="player_all_languages">كل اللغات</string>
+    <string name="player_back">رجوع</string>
+    <string name="player_translating">جارٍ الترجمة...</string>
+    <string name="player_downloading_translation_model">جارٍ تنزيل نموذج الترجمة...</string>
+    <string name="player_translation_unavailable">الترجمة غير متوفرة</string>
+    <string name="player_live_subtitles_status">ترجمة مباشرة · %1$s</string>
+    <string name="player_waiting_next_caption">بانتظار الترجمة التالية</string>
+    <string name="player_now_playing">يتم التشغيل الآن · %1$s</string>
+    <string name="player_active_subtitle">الترجمة النشطة</string>
+    <string name="player_subtitle">الترجمة</string>
+    <string name="player_replay_paragraph">إعادة تشغيل هذه الفقرة</string>
+    <string name="player_youtube_unavailable">YouTube غير متوفر</string>
+    <string name="player_no_internet">لا يوجد اتصال بالإنترنت</string>
+    <string name="player_youtube_could_not_load">تعذر على YouTube التحميل: %1$s</string>
+    <string name="player_youtube_http_error">أرجع YouTube الخطأ %1$d.</string>
+    <string name="player_webview_renderer_crashed_reload">تعطل عارض Android WebView. اضغط إعادة تحميل لإعادة إنشائه.</string>
+    <string name="player_webview_renderer_reclaimed_reload">أوقف Android عارض WebView لتحرير الذاكرة. اضغط إعادة تحميل لإعادة إنشائه.</string>
+    <string name="player_reload">إعادة تحميل</string>
+    <string name="playback_notification_channel">تشغيل الفيديو</string>
+    <string name="playback_notification_channel_description">تشغيل الفيديو وإيقافه مؤقتاً من السماعات وشاشة القفل وهذا الإشعار</string>
+    <string name="playback_play">تشغيل</string>
+    <string name="playback_pause">إيقاف مؤقت</string>
+    <string name="player_loop_line">تكرار هذا السطر</string>
+    <string name="player_stop_loop_line">إيقاف تكرار هذا السطر</string>
+    <string name="player_pip_unavailable">صورة داخل صورة غير متوفرة. تحقق من إعدادات Android.</string>
+</resources>
