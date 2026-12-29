@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_controller_title">يد التحكم بالألعاب</string>
+    <string name="settings_controller_summary">ماذا يفعل كل زر</string>
+    <string name="controller_action_play">تشغيل أو إيقاف مؤقت</string>
+    <string name="controller_action_replay">إعادة تشغيل السطر</string>
+    <string name="controller_action_lines">السطر السابق أو التالي</string>
+    <string name="controller_action_translation">إظهار الترجمة أو إخفاؤها</string>
+    <string name="controller_action_words">الكلمة السابقة أو التالية</string>
+    <string name="controller_action_save">حفظ الكلمة في التدريب</string>
+    <string name="controller_action_anki">إرسال الكلمة إلى Anki</string>
+    <string name="controller_action_ignore">تجاهل الكلمة</string>
+    <string name="controller_action_known">تحديد الكلمة كمعروفة</string>
+    <string name="controller_buttons_play" translatable="false">A · Start</string>
+    <string name="controller_buttons_replay" translatable="false">B · ▼</string>
+    <string name="controller_buttons_lines" translatable="false">▶ ▶</string>
+    <string name="controller_buttons_translation" translatable="false">X · ▲ · Select</string>
+    <string name="controller_buttons_words" translatable="false">X · Y</string>
+    <string name="controller_buttons_save" translatable="false">L1</string>
+    <string name="controller_buttons_anki" translatable="false">R1</string>
+    <string name="controller_buttons_ignore" translatable="false">L2</string>
+    <string name="controller_buttons_known" translatable="false">R2</string>
+</resources>
