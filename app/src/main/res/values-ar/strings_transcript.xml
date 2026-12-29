@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="whole_transcript_search">البحث في النص الكامل</string>
+    <string name="whole_transcript_no_match">لا يوجد سطر يحتوي هذه الكلمات.</string>
+    <string name="whole_transcript_export">تصدير</string>
+    <string name="whole_transcript_format_text">ملف نصي</string>
+    <string name="whole_transcript_format_srt">ملف ترجمة (SRT)</string>
+    <string name="whole_transcript_with_translation">تضمين الترجمة</string>
+    <string name="whole_transcript_with_translation_note">الأسطر التي لم تُترجم بعد تُترجم أولاً، لذلك قد يستغرق الفيديو الطويل بضع دقائق.</string>
+    <string name="whole_transcript_export_save">حفظ</string>
+    <string name="whole_transcript_exporting">جارٍ تصدير النص الكامل…</string>
+    <string name="whole_transcript_exported">تم حفظ النص الكامل.</string>
+    <string name="whole_transcript_export_failed">تعذر حفظ النص الكامل.</string>
+    <string name="whole_transcript_export_cancelled">تم إيقاف التصدير</string>
+    <string name="whole_transcript_export_cancel">إيقاف</string>
+    <string name="whole_transcript_export_ok">موافق</string>
+    <string name="whole_transcript_setting_description">يضيف النص الكامل إلى القائمة الصغيرة التي يفتحها ترس لوحة الترجمة: كل سطر من الفيديو، مع بحث، واضغط للقفز إليه، وتصدير.</string>
+    <plurals name="whole_transcript_practice_lines">
+        <item quantity="one">التدريب على %1$d سطر</item>
+        <item quantity="other">التدريب على %1$d سطر</item>
+    </plurals>
+    <string name="whole_transcript_tab_key_words">الكلمات المفتاحية</string>
+    <string name="whole_transcript_key_words_loading">جارٍ العثور على الكلمات المفتاحية في هذا الفيديو.</string>
+    <string name="whole_transcript_key_words_empty">لم يتم العثور على كلمات مفتاحية غير مألوفة في هذا الفيديو.</string>
+    <plurals name="whole_transcript_key_words_occurrences">
+        <item quantity="one">%1$d مرة</item>
+        <item quantity="other">%1$d مرة</item>
+    </plurals>
+    <string name="whole_transcript_key_words_mark_known">تحديد كمعروفة</string>
+    <string name="whole_transcript_key_words_jump">القفز إلى %1$s</string>
+</resources>
