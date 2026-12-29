@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_guide_next">التالي</string>
+    <string name="onboarding_guide_get_started">ابدأ الآن</string>
+    <string name="onboarding_guide_dual_subtitles_title">ترجمة مزدوجة أثناء المشاهدة</string>
+    <string name="onboarding_guide_dual_subtitles_body">شغّل أي فيديو من YouTube وشاهد الترجمة الأصلية مع ترجمة مباشرة أسفلها.</string>
+    <string name="onboarding_guide_replay_title">أعد أي سطر فوراً</string>
+    <string name="onboarding_guide_replay_body">كل سطر منطوق يظهر مع ترجمته. اضغط زر التشغيل على أي سطر للرجوع بالفيديو إلى تلك اللحظة، واستخدم الترس لتغيير اللغات أو حجم النص.</string>
+    <string name="onboarding_guide_welcome">أهلاً بك في Linami</string>
+    <string name="onboarding_language_intro">اختر لغاتك مرة واحدة. يمكنك تغييرها لاحقاً من إعدادات الترجمة.</string>
+    <string name="onboarding_language_native_title">لغتك الأم</string>
+    <string name="onboarding_language_native_helper">تظهر كترجمة صغيرة مترجمة.</string>
+    <string name="onboarding_language_learning_title">اللغة التي تريد تعلمها</string>
+    <string name="onboarding_language_learning_helper">مسار الترجمة المفضل، الترجمة الكبيرة تتبع الفيديو.</string>
+    <string name="onboarding_language_select">اختر لغة</string>
+    <string name="onboarding_language_continue">متابعة</string>
+    <string name="onboarding_language_skip_for_now">تخطي الآن</string>
+    <string name="onboarding_goal_setup_title">حدد هدفاً يومياً</string>
+    <string name="onboarding_goal_setup_body">يمكنك تغييره في أي وقت من التقدم.</string>
+    <string name="onboarding_goal_per_day">دقيقة باليوم</string>
+    <string name="onboarding_goal_set">تعيين الهدف</string>
+    <string name="onboarding_goal_dialog_title">الهدف اليومي</string>
+    <string name="onboarding_goal_dialog_body">كم تريد أن تشاهد كل يوم؟</string>
+    <string name="onboarding_goal_save">حفظ</string>
+    <string name="onboarding_goal_cancel">إلغاء</string>
+    <string name="onboarding_progress_title">التقدم</string>
+    <string name="onboarding_progress_load_error">تعذر تحميل تقدمك. تحقق من التخزين وأعد فتح هذه الشاشة للمحاولة مجدداً.</string>
+    <string name="onboarding_progress_empty">شاهد فيديو مع الترجمة لبدء تتبع وقتك.</string>
+    <string name="onboarding_progress_today">اليوم</string>
+    <string name="onboarding_progress_goal">الهدف اليومي: %1$d دقيقة</string>
+    <string name="onboarding_progress_goal_reached">تم الوصول للهدف اليومي %1$d دقيقة</string>
+    <string name="onboarding_progress_goal_no_goal">لا يوجد هدف يومي</string>
+    <string name="onboarding_progress_streak_start">ابدأ سلسلة اليوم</string>
+    <string name="onboarding_progress_this_week">هذا الأسبوع</string>
+    <string name="onboarding_progress_this_month">هذا الشهر</string>
+    <string name="onboarding_progress_this_year">هذه السنة</string>
+    <string name="onboarding_progress_total">المجموع</string>
+    <string name="onboarding_progress_period_week">أسبوع</string>
+    <string name="onboarding_progress_period_month">شهر</string>
+    <string name="onboarding_progress_period_year">سنة</string>
+    <string name="onboarding_progress_bar_description">%1$s: %2$s</string>
+    <string name="study_calendar_previous_month">الشهر السابق</string>
+    <string name="study_calendar_next_month">الشهر التالي</string>
+    <plurals name="onboarding_progress_study_days">
+        <item quantity="one">%1$d يوم</item>
+        <item quantity="other">%1$d يوم</item>
+    </plurals>
+    <string name="onboarding_progress_languages">اللغات</string>
+    <string name="onboarding_progress_no_time_in_period">لا يوجد وقت في هذه الفترة بعد.</string>
+    <string name="onboarding_progress_language_counts">%1$s · %2$s</string>
+    <string name="onboarding_progress_footnote">يُحسب الوقت أثناء تشغيل فيديو في التطبيق، حسب لغة ترجمته. يُحفظ على هذا الجهاز فقط.</string>
+    <string name="onboarding_duration_under_minute">أقل من دقيقة</string>
+    <string name="onboarding_duration_minutes">%1$d دقيقة</string>
+    <string name="onboarding_duration_hours">%1$d ساعة</string>
+    <string name="onboarding_duration_hours_minutes">%1$d ساعة %2$d دقيقة</string>
+    <plurals name="onboarding_progress_streak_days">
+        <item quantity="one">سلسلة %1$d يوم</item>
+        <item quantity="other">سلسلة %1$d يوم</item>
+    </plurals>
+    <plurals name="onboarding_progress_videos">
+        <item quantity="one">%1$d فيديو</item>
+        <item quantity="other">%1$d فيديو</item>
+    </plurals>
+    <plurals name="onboarding_progress_saved_words">
+        <item quantity="one">%1$d كلمة محفوظة</item>
+        <item quantity="other">%1$d كلمة محفوظة</item>
+    </plurals>
+</resources>
