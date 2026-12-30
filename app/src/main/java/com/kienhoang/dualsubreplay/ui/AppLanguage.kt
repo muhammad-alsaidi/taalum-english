@@ -35,6 +35,7 @@ internal val APP_LANGUAGES =
         AppLanguageOption("zh-CN", "简体中文"),
         AppLanguageOption("id", "Bahasa Indonesia"),
         AppLanguageOption("az", "Azərbaycan dili"),
+        AppLanguageOption("ar", "العربية"),
     )
 
 internal const val APP_LANGUAGE_PREFERENCE = "app_language"
