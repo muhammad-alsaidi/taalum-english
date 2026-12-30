@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_holiday_effects_title">تأثيرات العطل</string>
+    <string name="settings_holiday_effects_description">مفاجآت صغيرة في الأيام الخاصة.</string>
+    <!-- Preview and debug builds only (Settings — Updates & messages) -->
+    <string name="settings_holiday_test_date_title">تاريخ اختبار العطلة (نسخة المعاينة)</string>
+    <string name="settings_holiday_test_date_description">تظاهر بأن اليوم هو أحد هذه الأيام لتجربة التأثيرات. اختر تاريخاً، اترك التطبيق وافتحه مرة أخرى: الفتح الأول يعرض التأثير الكبير، والفتحات اللاحقة تعرض البسيط.</string>
+    <string name="settings_holiday_test_date_off">إيقاف</string>
+    <string name="holiday_new_year_greeting">سنة جديدة سعيدة %1$d! أتمنى لك سنة مليئة بالكلمات الجديدة 🎆</string>
+    <string name="holiday_christmas_greeting">🎄 عيد ميلاد مجيد! شكراً لك على التعلم مع Linami 🎄</string>
+    <string name="holiday_tet_greeting">🧧 %1$s عيد تيت سعيد! 🧧</string>
+    <string name="holiday_spring_festival_greeting">🧧 %1$s عيد الربيع سعيد! 🧧</string>
+    <string name="holiday_seollal_greeting">🇰🇷 %1$s سولال سعيد! 🇰🇷</string>
+    <!-- Each culture's own Lunar New Year wish, shown with the interface language. -->
+    <string name="holiday_lunar_greeting_vi" translatable="false">Chúc mừng năm mới!</string>
+    <string name="holiday_lunar_greeting_zh" translatable="false">新年快乐!</string>
+    <string name="holiday_lunar_greeting_ko" translatable="false">새해 복 많이 받으세요!</string>
+</resources>
