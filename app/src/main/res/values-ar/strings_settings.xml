@@ -73,7 +73,6 @@
     <string name="settings_original_language">اللغة الأصلية</string>
     <string name="settings_third_line">السطر الثالث</string>
     <string name="settings_third_line_off">إيقاف</string>
-      <string name="settings_third_line_off">إيقاف</string>
     <string name="settings_third_line_hint">ترجمة إضافية تحت كل ترجمة، بلغة أخرى. تستهلك القليل من بيانات الإنترنت.</string>
     <string name="settings_third_line_title">سطر الترجمة الثالث</string>
     <string name="settings_third_line_choose">اختر لغة</string>
