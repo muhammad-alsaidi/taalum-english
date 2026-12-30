@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_beta_title">تجريبية (Beta)</string>
+    <string name="beta_section_hint">ميزات تجريبية. قد تتغير أو تتوقف عن العمل، وكل واحدة تبقى متوقفة حتى تشغّلها.</string>
+    <string name="beta_bilibili_title">Bilibili</string>
+    <string name="beta_bilibili_description">شاهد فيديوهات bilibili.com بترجمة مزدوجة. معظم الترجمات تحتاج تسجيل دخول إلى Bilibili. يفتح Bilibili أول مرة تشغّلها.</string>
+    <string name="beta_bilibili_tv_title">Bilibili International</string>
+    <string name="beta_bilibili_tv_description">شاهد فيديوهات bilibili.tv بترجمة مزدوجة. يفتح bilibili.tv أول مرة تشغّلها.</string>
+    <string name="beta_screen_text_description">اقرأ الترجمة المحروقة في صورة الفيديو، على هاتفك. تضيف "نص في الفيديو" إلى قائمة اللغة الأصلية.</string>
+    <string name="tabs_new_tab_site">علامة تبويب جديدة: %1$s</string>
+    <string name="tabs_name_bilibili_video">فيديو Bilibili</string>
+    <string name="tabs_name_bilibili_page">صفحة Bilibili</string>
+    <string name="tabs_open_new_site_tab">فتح %1$s في علامة تبويب</string>
+    <string name="bilibili_sign_in_body">يعرض Bilibili معظم الترجمات فقط للمشاهدين المسجلين. سجّل دخولك في صفحة Bilibili هنا (التطبيق لا يرى كلمة مرورك أبداً)، ثم اضغط "حاول مرة أخرى".</string>
+    <string name="bilibili_no_subtitles_title">هذا الفيديو لا يحتوي على ترجمة</string>
+    <string name="bilibili_no_subtitles_body">يعرض Bilibili قائمة ترجمات لهذا الفيديو. الترجمة التي هي جزء من الصورة لا يمكن قراءتها. جرّب فيديو ترجمته يمكنك تشغيلها في تطبيق Bilibili نفسه.</string>
+    <string name="bilibili_try_again">حاول مرة أخرى</string>
+    <string name="tabs_site_youtube" translatable="false">YouTube</string>
+    <string name="beta_offer_title">تشغيل %1$s (Beta)؟</string>
+    <string name="beta_offer_message">هذا رابط %1$s. %1$s هو موقع تجريبي (Beta) في Linami: شغّله لمشاهدة هذا الفيديو بترجمة مزدوجة. يمكنك إيقافه مرة أخرى في الإعدادات — تجريبية (Beta).</string>
+    <string name="beta_offer_turn_on">تشغيل</string>
+</resources>
