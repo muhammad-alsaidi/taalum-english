@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Word card: English word parts (prefixes, suffixes and roots), 2026-12-21 -->
+    <string name="word_parts_title">أجزاء الكلمة</string>
+    <string name="word_parts_prefix">بادئة</string>
+    <string name="word_parts_suffix">لاحقة</string>
+    <string name="word_parts_root">جذر</string>
+    <string name="word_parts_base_word">الكلمة الأساسية</string>
+</resources>
