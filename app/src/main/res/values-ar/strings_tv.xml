@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_layout_title">تخطيط التلفاز (تجريبي)</string>
+    <string name="tv_layout_description">تشغيل: صفحة بداية التلفاز مع بحث YouTube، وأزرار جهاز التحكم على الفيديو، وكلمات مختارة من قائمة. إيقاف: يعرض هذا التلفاز تخطيط الهاتف.</string>
+    <string name="tv_layout_notes">في الفيديو: موافق تشغّل أو توقف مؤقتاً، ◀ ▶ تنتقل إلى السطر السابق أو التالي، ▲ تعيد تشغيل السطر، ▼ تنتقل إلى الترجمة، والرجوع يفتح رئيسية التلفاز. موافق على سطر ترجمة يعرض كلماته.</string>
+    <string name="tv_layout_notes_tv_only">فقط على Android TV. ثبّت هذا التطبيق نفسه على Android TV أو Google TV لتجربته.</string>
+    <string name="tv_replay_line">إعادة تشغيل السطر</string>
+    <string name="tv_close">إغلاق</string>
+    <string name="tv_pick_a_word">اختر كلمة</string>
+    <string name="tv_home_back_to_video">عودة إلى الفيديو</string>
+    <string name="tv_home_youtube_page">صفحة YouTube</string>
+    <string name="tv_home_search">بحث YouTube</string>
+    <string name="tv_home_search_label">كلمات للبحث عنها</string>
+    <string name="tv_home_subtitles_only">مع ترجمة (CC)</string>
+    <string name="tv_home_recent">الأخيرة</string>
+    <string name="tv_home_continue_watching">متابعة المشاهدة</string>
+    <string name="tv_home_results">فيديوهات عن "%1$s"</string>
+    <string name="tv_home_searching">جارٍ البحث في YouTube…</string>
+    <string name="tv_home_no_results">لم يتم العثور على فيديوهات. جرّب كلمات أخرى.</string>
+    <string name="tv_home_search_failed">تعذّر البحث في YouTube. تحقق من الاتصال وحاول مرة أخرى.</string>
+    <string name="tv_home_try_again">حاول مرة أخرى</string>
+    <string name="tv_home_start_hint">ابحث عن فيديو باللغة التي تتعلمها، أو افتح صفحة YouTube. في الفيديو، ◀ ▶ تتنقل بين الأسطر و ▼ تنتقل إلى الترجمة.</string>
+    <string name="tv_home_cc" translatable="false">CC</string>
+</resources>
