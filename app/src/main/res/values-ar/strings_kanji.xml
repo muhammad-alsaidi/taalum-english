@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Word card: kanji details and the meaning panel (2026-10-24) -->
+    <string name="kanji_section_title">الكانجي</string>
+    <string name="kanji_back">عودة إلى %1$s</string>
+    <string name="kanji_grade_school">الصف الدراسي %1$d</string>
+    <string name="kanji_grade_secondary">المدرسة الثانوية</string>
+    <string name="kanji_grade_names">يُستخدم في الأسماء</string>
+    <string name="kanji_radical">الجذر %1$s</string>
+    <string name="kanji_on">أون</string>
+    <string name="kanji_kun">كون</string>
+    <string name="kanji_how_to_write">كيفية الكتابة</string>
+    <string name="kanji_play">تشغيل</string>
+    <string name="kanji_stroke_order_description">ترتيب ضربات %1$s، %2$s</string>
+    <string name="kanji_parts">الأجزاء</string>
+    <string name="kanji_part_radical">جذر</string>
+    <string name="kanji_part_sound">صوت %1$s</string>
+    <string name="kanji_part_sound_plain">صوت</string>
+    <string name="kanji_part_how_to_remember">كيفية التذكر</string>
+    <string name="kanji_memory_story">قصة التذكر</string>
+    <string name="kanji_my_story">قصتي</string>
+    <string name="kanji_my_story_hint">اكتب قصتك الخاصة (تُحفظ على هذا الهاتف)</string>
+    <string name="kanji_ai_story_button">قصة أخرى بالذكاء الاصطناعي</string>
+    <string name="kanji_ai_story_question">أعطني قصة تذكر قصيرة أخرى لكانجي %1$s، مبنية من أجزائه، وطريقة سهلة لتذكر قراءاته.</string>
+    <string name="practice_meaning_edit">تعديل المعنى</string>
+    <string name="practice_meaning_done">تم</string>
+    <string name="study_kanji_details_title">تفاصيل الحرف</string>
+    <string name="study_kanji_details_description">تُظهر الكلمات اليابانية والصينية كل حرف مع ترتيب ضرباته وأجزائه وقصة تذكر.</string>
+    <plurals name="kanji_strokes">
+        <item quantity="one">%1$d ضربة</item>
+        <item quantity="other">%1$d ضربات</item>
+    </plurals>
+</resources>
