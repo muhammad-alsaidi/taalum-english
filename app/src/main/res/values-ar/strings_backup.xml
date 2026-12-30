@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings, Backup &amp; sharing (docs/specs/2026-11-11-backup-and-setup-sharing.md) -->
+<resources>
+    <string name="backup_section_title">النسخ الاحتياطي والمشاركة</string>
+    <string name="backup_section_summary">الانتقال إلى هاتف جديد، مشاركة إعدادك</string>
+    <string name="backup_title">النسخ الاحتياطي</string>
+    <string name="backup_description">الإعدادات وكلمات التدريب والتقدم في ملف واحد. احتفظ به في مكان آمن لهاتف جديد.</string>
+    <string name="backup_button">نسخ احتياطي</string>
+    <string name="restore_button">استعادة</string>
+    <string name="backup_last">آخر نسخة احتياطية: %1$s</string>
+    <string name="backup_last_never">آخر نسخة احتياطية: أبداً</string>
+    <string name="share_title">مشاركة إعدادي</string>
+    <string name="share_description">أرسل إعداداتك إلى صديق على شكل رابط. الإعدادات فقط: أبداً كلماتك أو تقدمك أو إعدادات الذكاء الاصطناعي أو مفاتيحك.</string>
+    <string name="share_button">مشاركة الرابط</string>
+    <string name="use_setup_button">استخدام إعداد</string>
+    <string name="undo_setup_button">التراجع عن آخر إعداد</string>
+    <string name="backup_dialog_message">اختر ما يدخل في الملف.</string>
+    <string name="backup_part_settings">الإعدادات</string>
+    <string name="backup_part_settings_detail">اللغات، والمظهر، وأدوات الدراسة، وخيارات الذكاء الاصطناعي</string>
+    <string name="backup_part_words">كلمات التدريب</string>
+    <string name="backup_part_progress">التقدم</string>
+    <string name="backup_part_progress_detail">%1$s من الدراسة وهدفك اليومي</string>
+    <string name="backup_never_included">لا يدخل في الملف أبداً: مفاتيح الذكاء الاصطناعي، وتسجيل دخول YouTube الخاص بك، ومحادثات الذكاء الاصطناعي وذكرياته، والعنوان المخصص للذكاء الاصطناعي، والوصول الكامل، ومقاطع صوت وصور Anki.</string>
+    <string name="backup_save">حفظ الملف</string>
+    <string name="backup_saved">تم حفظ النسخة الاحتياطية.</string>
+    <string name="restore_dialog_title">استعادة هذه النسخة الاحتياطية؟</string>
+    <string name="restore_from">من %1$s، إصدار التطبيق %2$s</string>
+    <string name="restore_settings_detail">تستبدل إعداداتك الحالية</string>
+    <string name="restore_keys_note">بعد الاستعادة، أضف مفاتيح الذكاء الاصطناعي الخاصة بك مرة أخرى إذا كنت تستخدم مساعد الذكاء الاصطناعي.</string>
+    <string name="restore_restart_note">يُعاد تشغيل التطبيق للإنهاء.</string>
+    <string name="restore_nothing">هذه النسخة الاحتياطية ليس فيها شيء للاستعادة.</string>
+    <string name="backup_cancel">إلغاء</string>
+    <string name="use_setup_title">استخدام هذا الإعداد؟</string>
+    <string name="use_setup_no_changes">إعداداتك تطابق هذا الإعداد أصلاً.</string>
+    <string name="use_setup_other">إعدادات أخرى</string>
+    <string name="use_setup_note">الإعدادات المشتركة لا تغيّر أبداً كلماتك أو تقدمك أو إعدادات الذكاء الاصطناعي أو مفاتيحك. يمكنك التراجع عنها في الإعدادات، النسخ الاحتياطي والمشاركة. يُعاد تشغيل التطبيق للإنهاء.</string>
+    <string name="use_setup_confirm">استخدام الإعداد</string>
+    <string name="paste_setup_message">الصق رابط الإعداد الذي أرسله لك صديق.</string>
+    <string name="paste_setup_label">رابط الإعداد</string>
+    <string name="paste_setup_continue">متابعة</string>
+    <string name="setup_link_invalid">هذا ليس رابط إعداد، أو جزء منه مفقود.</string>
+    <string name="share_setup_text">إعداد Linami الخاص بي: %1$s</string>
+    <string name="backup_failed">تعذّر الإنهاء: %1$s</string>
+    <string name="backup_open_failed">تعذّر فتح الملف.</string>
+    <plurals name="backup_part_words_detail">
+        <item quantity="one">%1$d كلمة، مع الحزم وتواريخ المراجعة والكلمات المعروفة وقصص الكانجي الخاصة بك</item>
+        <item quantity="other">%1$d كلمات، مع الحزم وتواريخ المراجعة والكلمات المعروفة وقصص الكانجي الخاصة بك</item>
+    </plurals>
+    <plurals name="restore_words_detail">
+        <item quantity="one">تضيف كلمة جديدة %1$d. الكلمات التي لديك أصلاً تحتفظ بتاريخ المراجعة الأحدث.</item>
+        <item quantity="other">تضيف %1$d كلمات جديدة. الكلمات التي لديك أصلاً تحتفظ بتاريخ المراجعة الأحدث.</item>
+    </plurals>
+    <plurals name="restore_progress_detail">
+        <item quantity="one">تضيف يوم دراسة %1$d. الأيام التي لديك أصلاً تحتفظ بالوقت الأعلى.</item>
+        <item quantity="other">تضيف %1$d أيام دراسة. الأيام التي لديك أصلاً تحتفظ بالوقت الأعلى.</item>
+    </plurals>
+    <plurals name="use_setup_changes">
+        <item quantity="one">سيتغير إعداد %1$d:</item>
+        <item quantity="other">ستتغير %1$d إعدادات:</item>
+    </plurals>
+    <plurals name="use_setup_more">
+        <item quantity="one">+%1$d أكثر</item>
+        <item quantity="other">+%1$d أكثر</item>
+    </plurals>
+</resources>
