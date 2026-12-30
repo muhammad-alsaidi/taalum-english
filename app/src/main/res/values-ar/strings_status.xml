@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="status_waiting_for_captions">بانتظار ترجمة YouTube ولغتها. شغّل الفيديو مع تفعيل الترجمة.</string>
+    <string name="status_translating_live_captions">جارٍ ترجمة الترجمة المباشرة…</string>
+    <string name="status_live_translation_not_supported">الترجمة المباشرة غير مدعومة لـ %1$s</string>
+    <string name="status_translation_needs_online">لا يوجد ترجمة دون اتصال. في الإعدادات، اضبط "ترجمة الترجمة مع" على Google أو الذكاء الاصطناعي.</string>
+    <string name="status_current_captions_only">الترجمة الحالية فقط: إعادة الفقرة غير متاحة.</string>
+    <string name="status_live_subtitles_unavailable">الترجمة المباشرة غير متاحة. تحقق من اتصال تنزيل النموذج اللغوي.</string>
+    <string name="status_finding_caption_track">جارٍ البحث عن أفضل مسار ترجمة…</string>
+    <string name="status_preparing_subtitles">جارٍ تجهيز الترجمة قرب التشغيل…</string>
+    <string name="status_downloading_translation_model">جارٍ تنزيل نموذج الترجمة…</string>
+    <string name="status_downloading">جارٍ تنزيل %1$s للترجمة…</string>
+    <string name="status_subtitles_load_failed">تعذّر تحميل الترجمة. حاول مرة أخرى للمتابعة.</string>
+    <string name="status_original_captions_only">الترجمة الأصلية فقط — الترجمة غير متاحة</string>
+    <string name="status_preparing_translation">جارٍ تجهيز ترجمة %1$s…</string>
+    <string name="status_translation_unavailable">الترجمة غير متاحة الآن. تحقق من اتصالك، ثم حاول مرة أخرى.</string>
+    <string name="status_live_subtitles_title">ترجمة مباشرة</string>
+    <string name="status_retrying_full_transcript">إعادة محاولة النص الكامل</string>
+    <string name="status_retry_full_transcript">إعادة محاولة النص الكامل</string>
+    <string name="status_transcript_page_no_answer">النص الكامل: صفحة YouTube لم تجب عن هذا الفيديو بعد. التطبيق يستمر بالتحقق.</string>
+    <string name="status_transcript_page_no_tracks">النص الكامل: YouTube لا يسرد ترجمة لهذا الفيديو.</string>
+    <string name="status_transcript_page_no_player">النص الكامل: مشغّل YouTube ليس جاهزاً بعد. التطبيق يستمر بالتحقق.</string>
+    <string name="status_transcript_page_waiting">النص الكامل: YouTube لم يحمّل الترجمة بعد. يظهر عادة بعد بدء تشغيل الفيديو بقليل.</string>
+    <string name="status_transcript_page_unreadable">النص الكامل: الترجمة التي أرسلها YouTube تعذّرت قراءتها.</string>
+    <string name="status_transcript_download_failed">تعذّر تنزيل النص: %1$s</string>
+    <string name="status_transcript_page_detail">فحص الصفحة: %1$s</string>
+    <string name="translation_issue_button">مشكلة في الترجمة</string>
+    <string name="translation_issue_on_device_title">استخدام الترجمة على الجهاز</string>
+    <string name="translation_issue_on_device_message">Google Translate لا يعمل الآن، لذلك تُترجم هذه الفيديو على جهازك. التطبيق يتحقق من Google مرة أخرى كل دقيقتين وعند الفيديو التالي.</string>
+    <string name="translation_issue_youtube_title">استخدام ترجمة YouTube</string>
+    <string name="translation_issue_youtube_message">Google Translate لا يعمل الآن، لذلك يستخدم هذا الفيديو ترجمة YouTube المترجمة الخاصة به: الأسطر التي يتركها YouTube تُترجم على جهازك. التطبيق يتحقق من Google مرة أخرى كل دقيقتين وعند الفيديو التالي.</string>
+    <string name="translation_issue_try_google">حاول Google مرة أخرى</string>
+    <string name="translation_issue_ai_title">الترجمة أُوقفت مؤقتاً</string>
+    <string name="translation_issue_ai_message">فشل الذكاء الاصطناعي في الترجمة، لذلك تظهر أسطر Google Translate بدلاً منها. التطبيق يسأل الذكاء الاصطناعي مرة أخرى بعد 30 ثانية. تحقق من مفتاح الذكاء الاصطناعي الخاص بك وحده اليومي في الإعدادات — مساعد الذكاء الاصطناعي.</string>
+    <string name="translation_issue_ai_reply_message">أجاب الذكاء الاصطناعي، لكن ليس بترجمة يستطيع التطبيق استخدامها، لذلك تظهر أسطر Google Translate لهذه الأسطر. التطبيق يستمر بسؤال الذكاء الاصطناعي عن الأسطر التالية، ومفتاح الذكاء الاصطناعي الخاص بك يعمل.</string>
+    <string name="translation_issue_try_ai">حاول الذكاء الاصطناعي مرة أخرى</string>
+    <string name="problem_detail_show_more">عرض المزيد</string>
+    <string name="problem_detail_show_less">عرض أقل</string>
+</resources>
