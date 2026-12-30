@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mailbox_open">الرسائل</string>
+    <string name="mailbox_open_unread">الرسائل، %1$d جديدة</string>
+    <string name="mailbox_title">الرسائل</string>
+    <string name="mailbox_empty">لا توجد رسائل بعد</string>
+    <string name="mailbox_back">عودة</string>
+    <string name="mailbox_deleted">تم حذف الرسالة</string>
+    <string name="mailbox_undo">تراجع</string>
+    <string name="mailbox_trash">سلة المحذوفات</string>
+    <string name="mailbox_trash_is_empty">سلة المحذوفات فارغة.</string>
+    <string name="mailbox_empty_trash">إفراغ سلة المحذوفات</string>
+    <string name="mailbox_move_to_trash">نقل إلى سلة المحذوفات</string>
+    <string name="mailbox_moved_to_trash">تم النقل إلى سلة المحذوفات</string>
+    <string name="mailbox_mark_read">وضع علامة مقروءة</string>
+    <string name="mailbox_mark_unread">وضع علامة غير مقروءة</string>
+    <string name="mailbox_mark_all_read">وضع علامة مقروءة على الكل</string>
+    <string name="mailbox_mark_all_read_question">وضع علامة مقروءة على كل الرسائل؟</string>
+    <string name="mailbox_mark_all_read_confirm">وضع علامة مقروءة على الكل</string>
+    <string name="mailbox_cancel">إلغاء</string>
+    <string name="mailbox_restore">استعادة</string>
+    <string name="mailbox_delete_forever">حذف نهائياً</string>
+    <string name="mailbox_trash_emptied">تم إفراغ سلة المحذوفات</string>
+    <string name="message_play_testers_title">ساعد في اختبار Linami على Google Play</string>
+    <string name="message_play_testers_body">سيصل Linami قريباً إلى Google Play، وتطلب Google مختبرين أولاً. انضم إلى مجموعة المختبرين، ثم انضم إلى الاختبار وثبّت نسخة Play. يرجى إبقاؤها مثبتة لمدة 14 يوماً. تُثبَّت بجانب هذا التطبيق، لذا يمكنك الاحتفاظ بالاثنين.</string>
+    <string name="message_play_testers_group">الانضمام إلى المجموعة</string>
+    <string name="message_play_testers_join">الانضمام إلى الاختبار</string>
+    <string name="message_play_testers_discuss">ناقش على GitHub</string>
+</resources>
