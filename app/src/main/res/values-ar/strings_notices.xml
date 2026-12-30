@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notice_youtube_changed">غيّر YouTube شيئاً، لذلك قد لا تُحمّل الترجمة. الإصلاح في الطريق.</string>
+    <string name="notice_google_translate_limited">تحدّ Google Translate الطلبات الآن، لذلك قد تُترجم بعض الأسطر على الجهاز.</string>
+    <string name="notice_update_recommended">إصدار أحدث يصلح مشاكل في هذا الإصدار. افتح القائمة واضغط "التحقق من التحديثات".</string>
+    <string name="notice_close">إغلاق</string>
+    <string name="report_problem_title">الإبلاغ عن مشكلة</string>
+    <string name="report_problem_intro">لا يُرسل شيء إلا إذا اخترت ذلك. الإرسال بالبريد أو "فتح GitHub" يبدأ تقريراً بالتفاصيل أدناه، يمكنك تغييرها قبل الإرسال. يسرد الخطوات التي فشلت مؤخراً ومكان توقف التطبيق آخر مرة، أبداً فيديوهاتك أو ترجمتك أو حسابك.</string>
+    <string name="report_problem_open">فتح GitHub</string>
+    <string name="report_problem_copy">نسخ</string>
+    <string name="report_problem_copied">تم النسخ</string>
+    <string name="report_problem_also_copied">تم النسخ أيضاً. إذا أظهر GitHub نموذجاً فارغاً، اختر "تقرير خلل" والصقه تحت "لقطات الشاشة أو السجلات".</string>
+    <string name="report_problem_email">إرسال بالبريد</string>
+    <string name="report_problem_no_email">لا يوجد تطبيق بريد مضبوط على هذا الهاتف. اضغط "نسخ" وأرسل التقرير بطريقة أخرى.</string>
+    <string name="crash_notice_closed">أُغلق Linami بشكل غير متوقع آخر مرة.</string>
+    <string name="crash_notice_froze">توقف Linami عن الاستجابة آخر مرة.</string>
+    <string name="crash_notice_send">إرسال التقرير</string>
+    <string name="star_prompt_title">واو، عمل رائع!</string>
+    <string name="star_prompt_since">تتعلم معنا منذ %1$s</string>
+    <string name="star_prompt_time_label">قضيته في التعلم مع Linami</string>
+    <string name="star_prompt_message">استمر، كل فيديو يقرّبك أكثر من لغتك الجديدة.</string>
+    <string name="star_prompt_why">كل نجمة على GitHub تساعد متعلمين آخرين على إيجاد التطبيق والثقة به.</string>
+    <string name="star_prompt_share">مشاركة مع صديق</string>
+    <string name="star_prompt_later">ربما لاحقاً</string>
+    <string name="star_prompt_share_title">مشاركة Linami</string>
+    <string name="star_prompt_share_text">أنا أتعلم اللغات مع Linami، تطبيق مجاني يعرض ترجمتين على فيديوهات YouTube: %1$s</string>
+    <string name="milestone_title_good">%1$s ساعات من التعلم!</string>
+    <string name="milestone_message_good">أنت تبني عادة حقيقية. استمر!</string>
+    <string name="milestone_title_great">%1$s ساعات، رائع!</string>
+    <string name="milestone_message_great">معظم المتعلمين لا يصلون أبداً إلى هذا الحد. يجب أن تكون فخوراً.</string>
+    <string name="milestone_title_amazing">%1$s ساعات، لا يمكن إيقافك!</string>
+    <string name="milestone_message_amazing">هذا تفانٍ جدي. لغتك أصبحت جزءاً من حياتك الآن.</string>
+    <string name="milestone_title_legendary">%1$s ساعات، أسطوري!</string>
+    <string name="milestone_message_legendary">قلة جداً من المتعلمين يبذلون هذا القدر. رائع حقاً!</string>
+    <string name="milestone_share">مشاركة</string>
+    <string name="milestone_close">استمر في التعلم</string>
+    <string name="milestone_share_text">وصلت للتو إلى %1$s ساعات من تعلم اللغة مع Linami! %2$s</string>
+    <string name="progress_milestones">المعالم</string>
+    <string name="progress_milestone_reached">تم الوصول إلى %1$s</string>
+    <string name="progress_milestone_next">التالي: %1$s</string>
+    <string name="ocean_offer_text">هناك سمة محيط جديدة</string>
+    <string name="ocean_offer_try">جرّبها</string>
+</resources>
