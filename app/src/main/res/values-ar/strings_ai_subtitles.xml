@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_subtitles_no_captions_title">لا توجد ترجمة على YouTube</string>
+    <string name="ai_subtitles_no_captions_body">هذا الفيديو لا يحتوي على ترجمة، ولا حتى ترجمة تلقائية. يمكن للذكاء الاصطناعي الاستماع إليه وكتابتها.</string>
+    <string name="live_no_captions_title">لا توجد ترجمة في هذا البث المباشر</string>
+    <string name="live_no_captions_body">لا يعرض YouTube ترجمة لهذا البث المباشر. إذا بدأ البث بإرسال ترجمة، ستظهر هنا مع الترجمة. عادة ما تحصل إعادة البث على ترجمة بعد انتهاء البث.</string>
+    <string name="ai_subtitles_try_again">حاول مرة أخرى</string>
+    <string name="ai_subtitles_try_again_body">أنشئ الترجمة بالذكاء الاصطناعي. يستخدم مفتاح Gemini المجاني الخاص بك. يستمع Gemini إلى الفيديو على خوادم Google.</string>
+    <string name="ai_subtitles_add_key">أضف مفتاح Gemini مجانياً</string>
+    <string name="ai_subtitles_needs_key">تستخدم ترجمة الذكاء الاصطناعي مفتاح Gemini مجانياً من الإعدادات — مساعد الذكاء الاصطناعي. أضف واحداً، ثم عد إلى هذا الفيديو.</string>
+    <string name="ai_subtitles_starting">جارٍ إنشاء الترجمة بالذكاء الاصطناعي.</string>
+    <string name="ai_subtitles_progress">جارٍ إنشاء الترجمة بالذكاء الاصطناعي. تم %1$s من %2$s</string>
+    <string name="ai_subtitles_progress_unknown_length">جارٍ إنشاء الترجمة بالذكاء الاصطناعي. تم %1$s</string>
+    <string name="ai_subtitles_track_label">%1$s (ترجمة الذكاء الاصطناعي)</string>
+    <string name="ai_subtitles_problem_key">لم يقبل Gemini مفتاحك. تحقق منه في الإعدادات — مساعد الذكاء الاصطناعي.</string>
+    <string name="ai_subtitles_problem_video">لا يستطيع Gemini فتح هذا الفيديو. قد يكون خاصاً أو مقيداً بالعمر أو غير متاح.</string>
+    <string name="ai_subtitles_problem_limit">تم استهلاك الحد المجاني لمفتاح Gemini الخاص بك في الوقت الحالي. حاول مرة أخرى لاحقاً.</string>
+    <string name="ai_subtitles_problem_busy">Gemini مشغول الآن. حاول مرة أخرى بعد دقيقة.</string>
+    <string name="ai_subtitles_problem_network">تعذر الوصول إلى Gemini. تحقق من اتصالك وحاول مرة أخرى.</string>
+    <string name="ai_subtitles_problem_refused">رفض Gemini كتابة ترجمة لهذا الفيديو. يفعل ذلك مع بعض الأغاني.</string>
+    <string name="ai_subtitles_problem_no_speech">لم يسمع Gemini أي كلام في هذا الفيديو.</string>
+    <string name="ai_subtitles_problem_failed">تعذرت قراءة إجابة Gemini. حاول مرة أخرى.</string>
+    <string name="ai_transcript_choice">نص الذكاء الاصطناعي (Gemini)</string>
+    <string name="song_lyrics_choice">كلمات الأغنية (LRCLIB)</string>
+    <string name="song_lyrics_choice_offer">يبدو أن هذه أغنية بترجمة تلقائية، وهي غالباً ما تخطئ في الكلمات.</string>
+    <string name="ai_transcript_make">احصل على كلمات حقيقية</string>
+    <string name="ai_transcript_offer">كلمات متزامنة مجانية من LRCLIB. لا يُستخدم أي ذكاء اصطناعي.</string>
+    <string name="ai_transcript_lyrics_note">%1$s (كلمات الأغنية)</string>
+    <string name="ai_transcript_looking_for_lyrics">جارٍ البحث عن كلمات متزامنة…</string>
+    <string name="ai_transcript_no_lyrics_needs_key">لم يتم العثور على كلمات متزامنة مطابقة لهذا الفيديو. أضف مفتاح Gemini مجانياً، وسيتمكن الذكاء الاصطناعي من كتابتها.</string>
+    <string name="ai_transcript_looking_for_song_lyrics">جارٍ البحث عن كلمات متزامنة… الأغنية %1$d من %2$d</string>
+    <string name="ai_transcript_some_lyrics_needs_key">تم العثور على كلمات متزامنة لبعض الأغاني. أضف مفتاح Gemini مجانياً، وسيتمكن الذكاء الاصطناعي من كتابة الباقي.</string>
+    <string name="ai_transcript_no_free_lyrics">لم يتم العثور على كلمات متزامنة مجانية مطابقة لهذا الفيديو.</string>
+    <string name="ai_transcript_some_free_lyrics">تم العثور على كلمات متزامنة مجانية لـ %1$d من %2$d أغنية.</string>
+    <string name="ai_transcript_write_with_ai">اكتب الكلمات بالذكاء الاصطناعي</string>
+    <string name="ai_transcript_write_rest_with_ai">اكتب الباقي بالذكاء الاصطناعي</string>
+    <string name="screen_text_read">اقرأ النص الموجود في الفيديو</string>
+    <string name="screen_text_title">النص الموجود في الفيديو</string>
+    <string name="screen_text_reading">جارٍ قراءة النص الموجود في الفيديو…</string>
+    <string name="screen_text_preparing">جارٍ تجهيز قارئ النص…</string>
+    <string name="screen_text_unavailable">لا يستطيع هذا الهاتف قراءة النص الموجود في هذا الفيديو.</string>
+</resources>
