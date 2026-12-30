@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_section_updates_title">التحديثات والرسائل</string>
+    <string name="updates_check">التحقق من التحديثات</string>
+    <string name="updates_version">الإصدار %1$s</string>
+    <string name="updates_available_short">الإصدار %1$s متوفر</string>
+    <string name="updates_checking">جارٍ التحقق من التحديثات…</string>
+    <string name="updates_up_to_date">لديك أحدث إصدار (%1$s).</string>
+    <string name="updates_available">الإصدار %1$s متوفر. لديك %2$s.</string>
+    <string name="updates_first_time_note">في المرة الأولى، يطلب منك Android السماح بتثبيت تطبيقات من Linami. كلماتك وإعداداتك المحفوظة تبقى.</string>
+    <string name="updates_whats_new">ما الجديد</string>
+    <string name="updates_update">تحديث</string>
+    <string name="updates_not_now">ليس الآن</string>
+    <string name="updates_downloading">جارٍ تنزيل الإصدار %1$s…</string>
+    <string name="updates_hide">إخفاء</string>
+    <string name="updates_ready">الإصدار %1$s جاهز للتثبيت.</string>
+    <string name="updates_install">تثبيت</string>
+    <string name="updates_installing">جارٍ التثبيت… يُغلق التطبيق أثناء التحديث.</string>
+    <string name="updates_try_again">حاول مرة أخرى</string>
+    <string name="updates_open_github">فتح GitHub</string>
+    <string name="updates_unsupported">نُسخة هذا التطبيق بُنيت على حاسوب، لذلك لا تستطيع تحديث نفسها. احصل على أحدث إصدار على GitHub.</string>
+    <string name="updates_unsupported_device">الإصدارات الجديدة تُصنع لهواتف بمعالجات ARM، وهذا الجهاز لا يستطيع تشغيلها. الإصدار الذي لديك يستمر بالعمل، و GitHub فيه كل الإصدارات.</string>
+    <string name="updates_problem_offline">تعذّر الوصول إلى GitHub. تحقق من اتصالك وحاول مرة أخرى.</string>
+    <string name="updates_problem_interrupted">توقف التنزيل قبل أن ينتهي. حاول مرة أخرى للمتابعة من حيث توقف.</string>
+    <string name="updates_problem_busy">GitHub مشغول الآن. حاول مرة أخرى بعد بضع دقائق.</string>
+    <string name="updates_problem_github">أرسل GitHub إجابة غير متوقعة. حاول مرة أخرى لاحقاً.</string>
+    <string name="updates_problem_checksum">التنزيل لم يطابق مجموع GitHub التحققي، لذلك تم حذفه.</string>
+    <string name="updates_problem_wrong_app">التنزيل ليس إصداراً أحدث من هذا التطبيق، لذلك لم يُثبّت.</string>
+    <string name="updates_problem_app_install">تعذّر على Android تثبيت التحديث.</string>
+    <string name="updates_problem_cancelled">تم إلغاء التحديث.</string>
+    <string name="updates_auto_title">التحديث تلقائياً</string>
+    <string name="updates_auto_description">مرة في اليوم عندما تفتح التطبيق، يتحقق من GitHub عن إصدار جديد، وينزّله على Wi-Fi ويثبّته عندما تترك التطبيق، أبداً أثناء تشغيل فيديو.</string>
+    <string name="updates_reminders_title">أخبرني عن الإصدارات الجديدة</string>
+    <string name="updates_reminders_description">مرة في اليوم عندما تفتح التطبيق، يقرأ ملفاً صغيراً على GitHub ليعرف عن الإصدارات الجديدة والإصلاحات المؤقتة لتغييرات YouTube أو Google. لا يُرسل شيء عنك أو عن فيديوهاتك. عندما يكون متوقفاً، يسأل التطبيق GitHub فقط عندما تضغط "التحقق من التحديثات".</string>
+    <string name="updates_skip_version">تخطي هذا الإصدار</string>
+    <string name="updates_security_title">تحديث أمان</string>
+    <string name="updates_security_message">الإصدار %1$s يصلح مشكلة أمان في الإصدار الذي لديك (%2$s). حدّث الآن؟ كلماتك وإعداداتك المحفوظة تبقى.</string>
+    <string name="updates_reminders_off_hint">بينما هذا متوقف، لن تسمع عن إصدارات جديدة أو تحديثات أمان</string>
+    <string name="updates_security_details">ما الذي تم إصلاحه؟</string>
+    <string name="updates_play_ready">إصدار جديد جاهز.</string>
+    <string name="updates_restart">إعادة تشغيل</string>
+    <string name="messages_from_us_title">رسائل منا</string>
+    <string name="messages_from_us_description">الأخبار، وطلبات المختبرين، ورسائل العطل في رسائل القائمة.</string>
+</resources>
