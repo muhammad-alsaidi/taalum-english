@@ -231,7 +231,6 @@
         <item quantity="one">%1$d مفتاح</item>
         <item quantity="other">%1$d مفتاح</item>
     </plurals>
-    <string name="ai_action_open_video">فتح \"%1$s\"</string>
     <string name="ai_action_find_videos">تم البحث في YouTube عن \"%1$s\"</string>
     <string name="ai_action_web_search">تم البحث في الويب عن \"%1$s\"</string>
     <string name="ai_action_look_screen">النظر إلى الشاشة</string>
